@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "notes": "Record a meeting: both sides are written down on this computer, Claude puts a summary in the note and proposes tasks. “Hey Jarvis” works next to “Hey Notes”.",
-  "pub_date": "2026-12-23T14:07:37Z",
+  "version": "1.5.0",
+  "notes": "Notes on your iPhone: today’s tasks and the notes you choose, also without a connection, encrypted, through your own Google account. Add things with “Hey Siri”. Set it up in Settings, iPhone.",
+  "pub_date": "2026-12-23T14:36:29Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.4.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFNsLzB0OHFIUnpxMHdXQTZsMFZ3a1BFekEzS05wb2t5ZTAxSkwxaXh5d1BoeU5tcUpnN2s0b1VYTC9TeVVTNGJKZHRtVCs1TElYd1dmWThQRWZFc0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMzNzkwCWZpbGU6Tm90ZXNfMS40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNC4wCjdyZFZsa2xiMndJSmtrbTM3QnFieDZjWDBXOXAvTlhPTklvUlBTUndLSnRUUWsyQ2NOazE1czlneUJ6c0VncHgrNmpwdk44dmUwejNoM0lsR1crZkJ3PT0K"
+      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.5.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFZja0VjWlNqY0pWMU9mUVZ2MDRmUWlJbkdwYkoyemtVMGpxaUhxUkkrMlloakJHWGt2S2J5TzhMaDBsRHJYRTd0MG1tcEdrdURRSEJ0U1FlaWl6Q0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2NTA3CWZpbGU6Tm90ZXNfMS41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4wCnZsdk94a0VxR2dMeVdFMXJhTjNRWm15VllCeWxXTG10S3hzck1SdjNyRlJ6NTczQXZ1OElqZEtnbWNxa3U5NFpIV29WSVlOQy8zR2ljWHhUNHQvb0F3PT0K"
     }
   }
 }
