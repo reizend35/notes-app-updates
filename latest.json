@@ -1,11 +1,11 @@
 {
-  "version": "1.5.1",
-  "notes": "The Inter font everywhere, on the computer and on the phone page.",
-  "pub_date": "2026-12-23T14:55:01Z",
+  "version": "1.6.0",
+  "notes": "Sign in to Google in the browser. Connect an iPhone with only a code. Passwords, also in the browser. Faster voice commands, right-click menus, a new sidebar, and your theme and choices are remembered.",
+  "pub_date": "2026-12-23T19:52:35Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.5.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFc3cDlBcDN4RW93MUkrdVlOL1JrSmdEVmd5eHNPZUdFNjN4K0d2WmZXZU84M3IvVTBJYUZoL0NFVzZtUlJDczlKcTNkekVnN2c3WDArbGd0VExvL0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM3NjIwCWZpbGU6Tm90ZXNfMS41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4xCmRCcHJiazNiMktkcU9WVjBqTm5OdWZjYnJtcWl4UW1hL1owWnhYOHloV0VXR3I4WDhMNnRBWGIzdDkyRmRCQzlMaUpqV0FNRVF4eE9vSWlNQ0pYNkFnPT0K"
+      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.6.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFJncUVXdnFkUmdnYW5NOHlUTk1oOVd2TTArUnJZb0lVcmppejZ1QVlYdEdyWUZuT0N5R013dngyUnlqMHQ3Q0lEd0ozcUdCSEhLcjZwd3BGNkN3RWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU0NjQ5CWZpbGU6Tm90ZXNfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCkRTUmk0UDNxd2h0M09xV3pNVDdtQncwK1pwR2dJVllKWTlyTHpQaUhlWUI3SFhiZzdMNG9OcmhqSGdVaHRSZ1Q4TGwxbmw2SHMxN2pPdUsrRU5yckFBPT0K"
     }
   }
 }
