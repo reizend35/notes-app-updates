@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "First full version.",
-  "pub_date": "2026-12-23T03:45:36Z",
+  "version": "1.1.0",
+  "notes": "A board that works like Trello, full forms for people and companies, new dropdowns, a new Quick capture, note categories, pinned notes and an Activity screen.",
+  "pub_date": "2026-12-23T11:30:39Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.0.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFo2ajZRVlkzM2Z3bFJHS085UHZJRzVpYU9jemxTYk5GbmwwSmtZRURPL0lNL1J3YmEzU2F3MTFQVHZOZXZrTklSeDFIYzlveitKS1BzU2NBUHYwNFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk3NDE4CWZpbGU6Tm90ZXNfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCnA0M2s2QjZNZmZJeXBVR3hTcnhzcGVpUFJtSTZaNUU5anBWeWNRVWZZa0c3dmxtUWwyMDJZMjlPS1dqYjlIU1FLRGZtZk5QdjNXeGhhR3NzSHFSREJnPT0K"
+      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.1.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFJNZXFNUWpraWsvMitMR0tDUnBydFBjVXNsc2IyYS9pQUR3T0srVmVmNG52UnJIWGltZ2pUOEtNclJBdmwrdkwxb3dtSGRLdXZjc3hxTVRyeWRjRXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1MzM0CWZpbGU6Tm90ZXNfMS4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4wCklYRTdGU2dkMnAzRm1iZDRORGxJcnBsWjV2WWw2N014TWdpcmlUSmt4OUtiU00xVjJjdHpOT0Vic0p0azd1c2x1MlhYQTllcWlrTk1STDVCMXBlOUF3PT0K"
     }
   }
 }
