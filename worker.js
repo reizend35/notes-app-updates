@@ -1,7 +1,7 @@
 // Keeps the page itself on the phone, so it opens at once and without a connection.
 // The data is not here: that is in the storage of the page.
-const NAME = "notes-b00f3f97a21d";
-const FILES = ["./","./icon.png","./assets/index-C73OV04O.js","./assets/index-DNX2mwPp.css"];
+const NAME = "notes-f7202fea6beb";
+const FILES = ["./","./icon.png","./assets/index-CJikKdQ1.js","./assets/index-CTiTl0DL.css","./assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2","./assets/inter-cyrillic-wght-normal-2agz58b6.woff2","./assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2","./assets/inter-greek-wght-normal-Cya7PFu9.woff2","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./assets/inter-vietnamese-wght-normal-DhWuCktV.woff2"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
