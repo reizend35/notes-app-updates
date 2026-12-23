@@ -1,11 +1,11 @@
 {
-  "version": "1.7.0",
-  "notes": "Read later: save a page with one click. Import passwords from Chrome and other browsers. Turn an open Gmail email into a task. Keep selected text from a page as a note or task.",
-  "pub_date": "2026-12-23T21:30:11Z",
+  "version": "1.7.1",
+  "notes": "Notes now tells you about a new version while it stays open.",
+  "pub_date": "2026-12-23T22:04:47Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.7.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFc0ckJmeVpLVnFjZ2swYnJFMGowamRVcVptVkQ5eHpCeHhKcGxrczZrTldBdEsrV010TXRGbW9rb2cvMmY4WUdNemw1Qm13enhyclFzNkxmdFh5SmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwODAxCWZpbGU6Tm90ZXNfMS43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNy4wCjNFb3plQUFDVmlKSjF5cFFiK1o0M2FqUlBXSDNXTC9NWEJhUXJ0Z204RzY2bWVZcVN3bnR2S3dueUNrVGV0N0g0aURWTEcxMjA4T3dFU3ZtcE9WckJnPT0K"
+      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.7.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFJnZ09QRkpXam8zM0JFVWM0bUo2Y2o2bHJRUUF5MlJaMU1mRk80c29uSGF0SmhyRXVWOEhNTmRzWmR6TldmVnlnTlI3c2ZHMlc3a3RKZ2U4WHIrSFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYzNDc2CWZpbGU6Tm90ZXNfMS43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNy4xCjJTeDcxZkRyUmF3ZHZyYmhzbVZXRGt5OGhnWnZ1Sm1icmZ0cHRlbFc2V2wzSEZ5dnZlNnp3bFdKOGZxOUNNbm5HRU1Wbml4bmJNV3F0Qy9vU1ZyaUN3PT0K"
     }
   }
 }
