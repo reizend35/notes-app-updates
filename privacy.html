@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Privacy of Notes</title>
+    <style>
+      :root { --bg: #ffffff; --ink: #1c1c1a; --muted: #66665f; --link: #2456c9; }
+      @media (prefers-color-scheme: dark) { :root { --bg: #1e1e1d; --ink: #f2f2ee; --muted: #b0b0a8; --link: #8fb0ff; } }
+      body { margin: 0 auto; max-width: 640px; padding: 48px 20px 80px; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, sans-serif; }
+      h1 { font-size: 32px; line-height: 1.2; margin: 0; }
+      h2 { font-size: 20px; margin: 36px 0 8px; }
+      p, ul { margin: 0 0 12px; }
+      ul { padding-left: 22px; }
+      .muted { color: var(--muted); }
+      a { color: var(--link); }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy of Notes</h1>
+    <p class="muted">23 December 2026</p>
+    <p>Notes is a personal app for notes and tasks on a Windows computer. This page says what it does with your Google account, if you choose to connect one.</p>
+
+    <h2>What it reads from Google</h2>
+    <ul>
+      <li><b>Your email address</b>, to show which account is connected.</li>
+      <li><b>Google Calendar</b>: the list of your calendars, and the meetings in the ones you choose. That is their time, title, place, description, guests and the link of a video call. It cannot change or delete them.</li>
+      <li><b>Google Sheets</b>: when you send a table, it makes a new sheet in your Google Drive. It has no access to files that it did not make.</li>
+    </ul>
+    <p>You allow Calendar and Sheets separately. The app never sees your Google password.</p>
+
+    <h2>Where it is kept</h2>
+    <p>On your own computer, in an encrypted database, and in the encrypted backups that you keep. The app talks to Google directly. What it reads from your Google account is not sent to the maker of the app.</p>
+
+    <h2>Who else gets it</h2>
+    <p>It is not sold, not used for advertising, and not used to train AI models by this app.</p>
+    <p>The app can work with Claude, an AI service of Anthropic, in your own Claude account. If you turn that on and ask it something, for example to plan your week, what it needs for the answer is sent to Claude. That can include your meetings. If you do not use Claude, nothing is sent there.</p>
+    <p>The use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+    <h2>How to remove it</h2>
+    <ul>
+      <li>Remove a calendar in Notes, under Calendars. Its meetings are deleted from the app. Notes that you wrote about them stay, the Activity screen keeps its record of what changed, and older backups keep what they had until they are deleted.</li>
+      <li>Disconnect Google Sheets in the settings of Notes. The sheets you made stay in your Google Drive.</li>
+      <li>When nothing in Notes uses an account any more, the app gives its access back to Google. You can also end it yourself at any time in <a href="https://myaccount.google.com/connections">your Google Account</a>.</li>
+    </ul>
+
+    <h2>Questions</h2>
+    <p>Write them <a href="https://github.com/reizend35/notes-app-updates/issues">on GitHub</a>. That place is public, so leave out anything private.</p>
+  </body>
+</html>
