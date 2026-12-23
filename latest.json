@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "notes": "Notes on your iPhone: today’s tasks and the notes you choose, also without a connection, encrypted, through your own Google account. Add things with “Hey Siri”. Set it up in Settings, iPhone.",
-  "pub_date": "2026-12-23T14:36:29Z",
+  "version": "1.5.1",
+  "notes": "The Inter font everywhere, on the computer and on the phone page.",
+  "pub_date": "2026-12-23T14:55:01Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.5.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFZja0VjWlNqY0pWMU9mUVZ2MDRmUWlJbkdwYkoyemtVMGpxaUhxUkkrMlloakJHWGt2S2J5TzhMaDBsRHJYRTd0MG1tcEdrdURRSEJ0U1FlaWl6Q0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2NTA3CWZpbGU6Tm90ZXNfMS41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4wCnZsdk94a0VxR2dMeVdFMXJhTjNRWm15VllCeWxXTG10S3hzck1SdjNyRlJ6NTczQXZ1OElqZEtnbWNxa3U5NFpIV29WSVlOQy8zR2ljWHhUNHQvb0F3PT0K"
+      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.5.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFc3cDlBcDN4RW93MUkrdVlOL1JrSmdEVmd5eHNPZUdFNjN4K0d2WmZXZU84M3IvVTBJYUZoL0NFVzZtUlJDczlKcTNkekVnN2c3WDArbGd0VExvL0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM3NjIwCWZpbGU6Tm90ZXNfMS41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4xCmRCcHJiazNiMktkcU9WVjBqTm5OdWZjYnJtcWl4UW1hL1owWnhYOHloV0VXR3I4WDhMNnRBWGIzdDkyRmRCQzlMaUpqV0FNRVF4eE9vSWlNQ0pYNkFnPT0K"
     }
   }
 }
