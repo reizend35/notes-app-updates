@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "notes": "Read later sums up what you save, with Claude. Claude projects can add tasks and notes. One browser extension for everything. Meetings keep the English said inside Turkish.",
-  "pub_date": "2026-12-24T07:06:08Z",
+  "version": "1.9.0",
+  "notes": "Agreed keeps promises and decisions from meetings and emails. Meetings lists every meeting note. Claude projects can attach files to tasks.",
+  "pub_date": "2026-12-24T08:12:43Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.8.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFRESHFyd29PdUpHY2xER3M0SFRCdTlveXIwK3VyakJFODIrSEpOaWs5ampVUmlDRDlvUWdSMG9BdVNocjJWdTFTUFJZNzVXUHN3R2xWTHJ2WTFFTndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk1NDc3CWZpbGU6Tm90ZXNfMS44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuOC4wCjVmOEhPemFkSXlQaExFaDFhTUtLOTVDWnQydnk5MzdPV3g2Nm1qQW1mNmMrQWJkYnR3MEx0aWNFQzdqYXRqY1dYamFZbWE4azM0NXhaRmxJWlZoUkR3PT0K"
+      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.9.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OGI1TW5SSFFEV1NkOU9ac0IwS3BsMldOQUpPdkRWT3RGQ2JmMUhSbVhCYm8va3o3ZFh4cTBnOGppWG15T3c0alhOZDhyL3E0M2lacERzcG1ZeTdxdEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk5OTQ1CWZpbGU6Tm90ZXNfMS45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuOS4wCjdUV2xUUFlvTmIyblhRYTJ6cDd5YWtoOXdjQU5ad3l2elBmVXpXUzB5TmNlQ0U0QzJiNjJ5d0R5cFdxU3V5NFZSRlNySUhlRGJha25wVVFWaWdXL0FBPT0K"
     }
   }
 }
