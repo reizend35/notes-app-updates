@@ -1,11 +1,11 @@
 {
-  "version": "1.10.0",
-  "notes": "Claude can now add projects, categories, contacts and Read later pages, and fill every field of tasks and notes.",
-  "pub_date": "2026-12-24T09:47:16Z",
+  "version": "1.11.0",
+  "notes": "Sign in to Claude again right where a summary stopped, and the waiting ones continue. A calmer Settings, and fuller Read later summaries.",
+  "pub_date": "2026-12-24T11:35:13Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.10.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OGZuTXJJVk9xbUd0ZTQxTzE2bWlGWU1JTmxOQU1NVWx5Rkh1UzdJcWpWOU9FY2Z3Y2pFUk8wanBLU29aRTFIbld6eU9NK2ZYZXlpZ0hlcEZ4ZGI5Unc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA1NjIyCWZpbGU6Tm90ZXNfMS4xMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwLjAKSmJtUDhHdElEVXE3TFRlN2pCOU9ZNnNJWWhVSUtWZXl0TFJESmxhdGo5d3ZKNXZNYnNKQk9DbkpIK0xYcFhpVlVwSjE0ZUZwemxWNU9LODUyWTlSQkE9PQo="
+      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.11.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OGQvK1dzVG1ZNkhGV2Rwcmw5R3RZbFhwWExPWXRaakUvUkpseWpxWHEwQ0JHRDBFSFZOVEY5QzY5YmE2eGxSZ0UvSnE2Qk05dWE3S2VNc3FZVngvZndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTExOTkyCWZpbGU6Tm90ZXNfMS4xMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjExLjAKdDV3SjBIUFlVV0IwTVJyQ2ladHVyOHZZcFY4a0pzRjZLaEVqc28wbmltU1V5MXMwb0huRzhubXZ0M21sem1XRDk0OEcwODVITkRMa1pLbW91WUJ6Q0E9PQo="
     }
   }
 }
