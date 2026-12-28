@@ -1,11 +1,11 @@
 {
-  "version": "1.12.0",
-  "notes": "PDFs on cards and in Read later open inside the app, with search, zoom and a button that copies all text. Download is there when you want it.",
-  "pub_date": "2026-12-28T08:18:06Z",
+  "version": "1.12.1",
+  "notes": "PDFs open at 100%.",
+  "pub_date": "2026-12-28T10:18:55Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.12.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OFhkUk5TUG8xV1Q0UnV5cHpmYXlvWlB2STE4c2pTaHR2ei9MbVA2K0NteDNaV2tlQ1lnN2dkcG9ySHd3ZDBhRkR0VytDTkpNczR1TlRkT2E1SUY4SkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ1ODU0CWZpbGU6Tm90ZXNfMS4xMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEyLjAKcTMvdjlPOUV6TTlXRTBVbG15NGZkZVlyTS9LWlFVVW9zTzZmczNYSFNpOHpFZWpkOTkxNklPeDV6a3crWXlxajk2S0xscXFlb0k0RGE3aVZtaHhaQWc9PQo="
+      "url": "https://raw.githubusercontent.com/reizend35/notes-app-updates/main/Notes_1.12.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTRoeG0zZkc0OGU0azhRWnBycjBKc0ZLL0lOa0huclVoOFB5NlNVYzRCYWsxeHIybnpkdDNXbTFaaWZ4VXlVZkVaOWRWS1BJV2Y5S1RQU3dVdXlaM3VYNTNpTDhHMUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUzMTE5CWZpbGU6Tm90ZXNfMS4xMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEyLjEKMll4RTAwVWc5akY3RWRsaE1xM21IT1U1T01KL2RNeTVYZ2xJVVI4SVFoc3prRFlUQU9IbEhWWlZTUHdJd1ZHaE45aENoN0Ribkt5Si9zcG13WSt2QlE9PQo="
     }
   }
 }
